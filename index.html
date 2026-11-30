@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кузгу — клининговая компания</title>
+  <meta name="description" content="Кузгу — уборка квартир, домов и офисов. Генеральная уборка, уборка после ремонта, мойка окон, химчистка мебели.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Кузгу, на главную">
+        <span class="logo__mark" aria-hidden="true"></span>
+        Кузгу
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#steps">Как работаем</a>
+        <a href="#calc">Цены</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="tel:+70000000000" class="header__phone">+7 (000) 000-00-00</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Главный экран -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Клининговая компания</p>
+          <h1>Чисто дома.<br>Свободно <em>вам</em>.</h1>
+          <p class="hero__lead">Убираем квартиры, дома и офисы. Привозим свою технику и средства, работаем по договору и отвечаем за результат.</p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">Заказать уборку</a>
+            <a href="#calc" class="btn btn--ghost">Рассчитать стоимость</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__tile hero__tile--a">
+            <span class="hero__tile-label">До</span>
+          </div>
+          <div class="hero__tile hero__tile--b">
+            <span class="hero__tile-label">После</span>
+            <svg viewBox="0 0 120 120" class="sparkle"><path d="M60 8 L68 52 L112 60 L68 68 L60 112 L52 68 L8 60 L52 52 Z"/></svg>
+          </div>
+          <div class="hero__badge">
+            <strong>Своя техника</strong>
+            и безопасные средства
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Поддерживающая уборка</span><span>Генеральная уборка</span><span>После ремонта</span><span>Мойка окон</span><span>Химчистка мебели</span><span>Уборка офисов</span>
+        <span>Поддерживающая уборка</span><span>Генеральная уборка</span><span>После ремонта</span><span>Мойка окон</span><span>Химчистка мебели</span><span>Уборка офисов</span>
+      </div>
+    </div>
+
+    <!-- Услуги -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2>Услуги</h2>
+          <p>Выберите формат уборки, а детали обсудим по телефону.</p>
+        </div>
+        <ol class="service-list">
+          <li class="service reveal">
+            <span class="service__num">01</span>
+            <div class="service__body">
+              <h3>Поддерживающая уборка</h3>
+              <p>Пыль, полы, кухня, санузел. Подходит для регулярного порядка раз в неделю или две.</p>
+            </div>
+            <span class="service__price">от 2 500 ₽</span>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">02</span>
+            <div class="service__body">
+              <h3>Генеральная уборка</h3>
+              <p>Отмываем всё: внутри шкафов и техники, плитку, двери, радиаторы, труднодоступные места.</p>
+            </div>
+            <span class="service__price">от 6 000 ₽</span>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">03</span>
+            <div class="service__body">
+              <h3>Уборка после ремонта</h3>
+              <p>Убираем строительную пыль, следы краски, клея и затирки. Помещение готово к заселению.</p>
+            </div>
+            <span class="service__price">от 8 000 ₽</span>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">04</span>
+            <div class="service__body">
+              <h3>Мойка окон</h3>
+              <p>Стёкла, рамы, подоконники и отливы. Работаем с балконами и витражным остеклением.</p>
+            </div>
+            <span class="service__price">от 600 ₽ / окно</span>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">05</span>
+            <div class="service__body">
+              <h3>Химчистка мебели и ковров</h3>
+              <p>Диваны, кресла, матрасы, ковры. Выезжаем на дом с профессиональным экстрактором.</p>
+            </div>
+            <span class="service__price">от 1 500 ₽</span>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">06</span>
+            <div class="service__body">
+              <h3>Уборка офисов</h3>
+              <p>Ежедневно, по графику или разово. Можем убирать вечером и в выходные, чтобы не мешать работе.</p>
+            </div>
+            <span class="service__price">по договору</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Как работаем -->
+    <section class="steps section section--dark" id="steps">
+      <div class="container">
+        <h2 class="steps__title">Как мы работаем</h2>
+        <div class="steps__grid">
+          <div class="step reveal">
+            <span class="step__num">1</span>
+            <h3>Заявка</h3>
+            <p>Оставляете заявку на сайте или звоните. Уточняем площадь, тип уборки и удобное время.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num">2</span>
+            <h3>Точная цена</h3>
+            <p>Называем стоимость заранее. Она не меняется после приезда, если объём работ тот же.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num">3</span>
+            <h3>Уборка</h3>
+            <p>Приезжаем в срок со своим оборудованием и средствами. Вам не нужно ничего покупать.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num">4</span>
+            <h3>Приёмка</h3>
+            <p>Вы проверяете результат. Если что-то не устроило, переделаем бесплатно.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="calc section" id="calc">
+      <div class="container calc__grid">
+        <div class="calc__intro">
+          <h2>Сколько стоит уборка</h2>
+          <p>Предварительный расчёт. Точную стоимость менеджер подтвердит по телефону.</p>
+        </div>
+        <form class="calc__form" id="calcForm">
+          <fieldset class="field">
+            <legend>Тип уборки</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="type" value="60" checked><span>Поддерживающая</span></label>
+              <label class="chip"><input type="radio" name="type" value="140"><span>Генеральная</span></label>
+              <label class="chip"><input type="radio" name="type" value="180"><span>После ремонта</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="area" class="field__label">Площадь: <output id="areaOut">50</output> м²</label>
+            <input type="range" id="area" min="20" max="250" step="5" value="50">
+          </div>
+
+          <fieldset class="field">
+            <legend>Дополнительно</legend>
+            <div class="checks">
+              <label class="check"><input type="checkbox" value="1500"><span>Мойка окон (до 3 шт.)</span><b>+1 500 ₽</b></label>
+              <label class="check"><input type="checkbox" value="800"><span>Духовка и холодильник</span><b>+800 ₽</b></label>
+              <label class="check"><input type="checkbox" value="700"><span>Глажка белья (1 час)</span><b>+700 ₽</b></label>
+            </div>
+          </fieldset>
+
+          <div class="calc__total">
+            <span>Примерно</span>
+            <strong id="total">3 000 ₽</strong>
+            <a href="#contact" class="btn btn--accent">Оформить заявку</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Почему мы -->
+    <section class="why section">
+      <div class="container why__grid">
+        <blockquote class="why__quote reveal">
+          «Мы убираем так, как убирали бы у себя дома: внимательно, аккуратно и без спешки.»
+          <cite>Команда Кузгу</cite>
+        </blockquote>
+        <ul class="why__list">
+          <li class="reveal"><h3>Фиксированная цена</h3><p>Стоимость согласуем до начала работ.</p></li>
+          <li class="reveal"><h3>Проверенные сотрудники</h3><p>Каждый клинер проходит обучение и проверку.</p></li>
+          <li class="reveal"><h3>Гарантия результата</h3><p>Бесплатно исправим недочёты в течение суток.</p></li>
+          <li class="reveal"><h3>Безопасно для детей и животных</h3><p>Используем гипоаллергенные средства.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq">
+      <div class="container faq__inner">
+        <h2>Частые вопросы</h2>
+        <div class="faq__list">
+          <details>
+            <summary>Нужно ли мне быть дома во время уборки?</summary>
+            <p>Не обязательно. Можно передать ключи, а после уборки мы пришлём фотоотчёт.</p>
+          </details>
+          <details>
+            <summary>Чем вы убираете?</summary>
+            <p>Профессиональными средствами, безопасными для людей и животных. Если у вас аллергия, предупредите заранее, подберём состав.</p>
+          </details>
+          <details>
+            <summary>Как оплатить?</summary>
+            <p>Наличными, переводом или картой после уборки. Для компаний работаем по безналичному расчёту.</p>
+          </details>
+          <details>
+            <summary>Что если результат не понравится?</summary>
+            <p>Сообщите в течение 24 часов, и мы бесплатно приедем и исправим.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact section" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <h2>Закажите уборку</h2>
+          <p>Оставьте телефон, и мы перезвоним в течение 15 минут в рабочее время.</p>
+          <ul class="contact__list">
+            <li><span>Телефон</span><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+            <li><span>Почта</span><a href="mailto:info@kuzgu.ru">info@kuzgu.ru</a></li>
+            <li><span>Часы работы</span>ежедневно, 8:00–22:00</li>
+          </ul>
+        </div>
+        <form class="contact__form" id="contactForm" novalidate>
+          <label>
+            <span>Имя</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+          </label>
+          <label>
+            <span>Телефон</span>
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          </label>
+          <label>
+            <span>Комментарий</span>
+            <textarea name="message" rows="3" placeholder="Например: генеральная уборка, 2 комнаты, суббота"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--wide">Отправить заявку</button>
+          <p class="form__note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--light"><span class="logo__mark" aria-hidden="true"></span>Кузгу</a>
+      <p>© <span id="year">2026</span> Кузгу. Клининговая компания.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
