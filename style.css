@@ -350,10 +350,9 @@ input[type="range"] { width: 100%; accent-color: var(--green); height: 28px; cur
 }
 .work figcaption { margin-top: 14px; font-weight: 500; color: var(--ink-soft); }
 @media (max-width: 860px) {
-  .works__grid { grid-template-columns: repeat(3, 72%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
-  .work { scroll-snap-align: start; }
   .work:nth-child(3n+2), .work:nth-child(3n+2).reveal:not(.is-visible) { transform: none; }
-  .works__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; padding-bottom: 8px; }
+  .works__grid { grid-template-columns: repeat(2, 1fr); gap: 12px; row-gap: 20px; padding-bottom: 0; }
+  .work figcaption { font-size: .85rem; margin-top: 8px; line-height: 1.35; }
 }
 
 .hero__owner { margin-top: 28px; color: var(--ink-soft); }
