@@ -62,7 +62,7 @@ function calculate() {
   const sum = Math.round((base + extras) / 100) * 100;
 
   areaOut.textContent = area.value;
-  total.textContent = `${fmt.format(sum)} ₽`;
+  total.textContent = `${fmt.format(sum)} сом`;
 }
 
 calcForm.addEventListener('input', calculate);
@@ -76,7 +76,7 @@ contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const name = contactForm.elements.name;
   const phone = contactForm.elements.phone;
-  const phoneOk = phone.value.replace(/\D/g, '').length >= 10;
+  const phoneOk = phone.value.replace(/\D/g, '').length >= 9;
 
   name.classList.toggle('is-invalid', !name.value.trim());
   phone.classList.toggle('is-invalid', !phoneOk);
