@@ -336,3 +336,18 @@ input[type="range"] { width: 100%; accent-color: var(--green); height: 28px; cur
   .faq summary { font-size: 1rem; }
   .footer__inner { flex-direction: column; text-align: center; }
 }
+
+/* ===== Наши работы ===== */
+.works__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; }
+.work { margin: 0; }
+.work:nth-child(2) { margin-top: 64px; }
+.work img {
+  width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover;
+  border-radius: var(--radius); background: var(--bg-alt);
+}
+.work figcaption { margin-top: 14px; font-weight: 500; color: var(--ink-soft); }
+@media (max-width: 860px) {
+  .works__grid { grid-template-columns: repeat(3, 72%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .work { scroll-snap-align: start; }
+  .work:nth-child(2) { margin-top: 0; }
+}
