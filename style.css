@@ -355,3 +355,8 @@ input[type="range"] { width: 100%; accent-color: var(--green); height: 28px; cur
   .work:nth-child(3n+2), .work:nth-child(3n+2).reveal:not(.is-visible) { transform: none; }
   .works__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; padding-bottom: 8px; }
 }
+
+.hero__owner { margin-top: 28px; color: var(--ink-soft); }
+.hero__owner strong { color: var(--ink); }
+.hero__owner a { font-weight: 700; text-decoration: none; color: var(--green); }
+.hero__owner a:hover { text-decoration: underline; }
